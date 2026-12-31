@@ -89,7 +89,7 @@ stage_pre_install_source_fixes() {
     change_cpuusage
     add_ax6600_led
     set_custom_task
-    apply_passwall_fixes
+    # apply_passwall_fixes
     update_nss_pbuf_performance
     set_build_signature
     update_nss_diag
