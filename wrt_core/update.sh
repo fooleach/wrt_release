@@ -151,3 +151,4 @@ main() {
 }
 
 main "$@"
+rm -rf "$BUILD_DIR/package/openwrt-clashoo" && git clone --depth=1 https://github.com/kenzok8/openwrt-clashoo.git "$BUILD_DIR/package/openwrt-clashoo"
